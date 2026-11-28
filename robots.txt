@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hpxdu.github.io/trang-chu-go88/sitemap.xml
